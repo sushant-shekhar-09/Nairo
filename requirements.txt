@@ -1,0 +1,12 @@
+SpeechRecognition
+pyttsx3
+pywhatkit
+wikipedia
+pyjokes
+requests
+pyaudio            # or pipwin install pyaudio on Windows if direct pip fails
+# Optional / advanced:
+# vosk            # for offline speech recognition
+# pyautogui       # for GUI automation (clicks, typing)
+# playsound       # for local playback (platform-dependent)
+# python-dotenv   # for secure API key loading from .env
